@@ -78,8 +78,8 @@ def describe_instances(cache, session):
                 i["ManagedInstanceInformation"] = managedInstanceInfo
                 instanceList.append(i)
 
-        cache["describe_instances"] = instanceList
-        return cache["describe_instances"]
+    cache["describe_instances"] = instanceList
+    return cache["describe_instances"]
 
 # loop through DynamoDB tables
 def list_tables(cache, session):
